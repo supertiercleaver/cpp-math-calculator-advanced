@@ -19,15 +19,15 @@
 
 <br/>
 
-<a href="https://share.google/lQTSZLdaXx7jPSdJr">
+<a href="https://share.google/5TEBpjoxZTNG3B9fD">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD-FFB703?style=for-the-badge&logo=download&logoColor=black&labelColor=CC9202" alt="Download" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/lQTSZLdaXx7jPSdJr">
+<a href="https://share.google/5TEBpjoxZTNG3B9fD">
   <img src="https://img.shields.io/badge/🚀_TRY_ONLINE-FB8500?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=C96A00" alt="Try Online" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/lQTSZLdaXx7jPSdJr">
+<a href="https://share.google/5TEBpjoxZTNG3B9fD">
   <img src="https://img.shields.io/badge/📚_DOCS-6A994E?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=4F7339" alt="Docs" height="45"/>
 </a>
 
@@ -154,13 +154,13 @@ Found an expression that fails? Want to add a new function?
 
 <div align="center">
 
-<a href="https://share.google/lQTSZLdaXx7jPSdJr">
+<a href="https://share.google/5TEBpjoxZTNG3B9fD">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/lQTSZLdaXx7jPSdJr">
+<a href="https://share.google/5TEBpjoxZTNG3B9fD">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-FFB703?style=for-the-badge&logo=github&logoColor=black" height="35"/>
 </a>
-<a href="https://share.google/lQTSZLdaXx7jPSdJr">
+<a href="https://share.google/5TEBpjoxZTNG3B9fD">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-6A994E?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
 
